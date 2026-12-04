@@ -1,0 +1,24 @@
+# 环境变量与密钥（切勿上传 API Key）
+.env
+*.env
+config/secrets.json
+
+# Python 缓存与打包产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# 虚拟环境与编辑器配置
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# 大体积实验日志与临时缓存（便于控制提交包体积）
+logs/*.jsonl
+logs/*.json
+*.tmp
